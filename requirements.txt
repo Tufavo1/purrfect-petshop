@@ -1,0 +1,8 @@
+Django==5.1.7
+djangorestframework==3.16.1
+django-filter==25.1
+markdown==3.9
+Pillow==10.4.0
+sqlparse==0.5.3
+asgiref==3.8.1
+tzdata==2025.1
